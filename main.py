@@ -87,7 +87,7 @@ if st.button("🚀 Send"):
                             "content": user_prompt
                         }
                     ],
-                    model="llama-3.3-70b-versatile"
+                    model="openai/gpt-oss-120b"
                 )
 
                 st.session_state.answer = (
